@@ -1,0 +1,11 @@
+@CatalogoProduto.Api_HostAddress = http://localhost:5093
+
+GET {{CatalogoProduto.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{CatalogoProduto.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
