@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "WS5gvWAxibc=",
+  "dgSpecHash": "glF5TaJ4Iyw=",
   "success": true,
-  "projectFilePath": "C:\\Users\\user\\Desktop\\ProjetoEcommece\\CatalogoProduto.Api\\CatalogoProduto.Api.csproj",
+  "projectFilePath": "C:\\Users\\user\\Desktop\\catalago-produto\\ecommerce\\CatalogoProduto.Api\\CatalogoProduto.Api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\user\\.nuget\\packages\\microsoft.aspnetcore.openapi\\11.0.0\\microsoft.aspnetcore.openapi.11.0.0.nupkg.sha512",
     "C:\\Users\\user\\.nuget\\packages\\microsoft.openapi\\3.11.0\\microsoft.openapi.3.11.0.nupkg.sha512"

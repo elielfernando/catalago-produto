@@ -89,11 +89,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\user\\Desktop\\ProjetoEcommece\\CatalogoProduto.Api\\CatalogoProduto.Api.csproj",
+      "projectUniqueName": "C:\\Users\\user\\Desktop\\catalago-produto\\ecommerce\\CatalogoProduto.Api\\CatalogoProduto.Api.csproj",
       "projectName": "CatalogoProduto.Api",
-      "projectPath": "C:\\Users\\user\\Desktop\\ProjetoEcommece\\CatalogoProduto.Api\\CatalogoProduto.Api.csproj",
+      "projectPath": "C:\\Users\\user\\Desktop\\catalago-produto\\ecommerce\\CatalogoProduto.Api\\CatalogoProduto.Api.csproj",
       "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\user\\Desktop\\ProjetoEcommece\\CatalogoProduto.Api\\obj\\",
+      "outputPath": "C:\\Users\\user\\Desktop\\catalago-produto\\ecommerce\\CatalogoProduto.Api\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
